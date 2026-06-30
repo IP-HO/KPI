@@ -1,0 +1,22 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Backup files
+*_backup_*.xlsx
+
+# Output files (generated KPI reports)
+顺丰作业考核指标*.xlsx
+
+# Debug/temp
+debug_out.txt
+script_output.txt
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+Desktop.ini
