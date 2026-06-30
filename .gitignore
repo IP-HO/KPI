@@ -3,6 +3,9 @@ __pycache__/
 *.pyc
 *.pyo
 
+# Source data files (sensitive)
+5月/
+
 # Backup files
 *_backup_*.xlsx
 
